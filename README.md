@@ -82,7 +82,7 @@ python tools\build_content.py --src C:\path\to\HowToLiveBetter --out app\src\mai
 
 ## 下载安装
 
-到 [Releases](../../releases) 下载最新 `LiveBetter-v1.0.apk`，传到手机上安装（需要允许安装未知来源应用）。
+到 [Releases](https://github.com/c-onstantine/LiveBetter/releases) 下载最新 `LiveBetter-v1.0.apk`，传到手机上安装（需要允许安装未知来源应用）。
 
 - 系统要求：Android 14（API 34）及以上；
 - 首次启动是 3 屏引导，之后直接进首页；
