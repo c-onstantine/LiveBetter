@@ -1,0 +1,47 @@
+# --- Android / Gradle ---
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# 本机 SDK 路径，因机器而异，绝不提交
+local.properties
+
+# 签名材料
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# --- IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
+.kotlin/
+
+# --- 系统 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Python（内容管线）---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- 日志与临时文件 ---
+*.log
+*.hprof
+*.tmp
+*.bak

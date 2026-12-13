@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 叶身：不对称的两道弧，叶尖在右上 -->
+    <path
+        android:pathData="M40,71 C42,52 55,39 76,34 C74,55 60,68 40,71 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- 叶柄 -->
+    <path
+        android:pathData="M40,71 L33,79"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <!-- 叶脉 -->
+    <path
+        android:pathData="M43,66 C52,58 61,49 69,42"
+        android:strokeColor="#4DFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+</vector>

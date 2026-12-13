@@ -1,0 +1,16 @@
+time    : 2026-12-13T21:35:55.0574346+08:00
+device  : emulator-5554
+package : com.ltf.livebetter
+launch  : Starting: Intent { cmp=com.ltf.livebetter/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ltf.livebetter/.MainActivity
+TotalTime: 3335
+WaitTime: 3338
+Complete
+pid     : 25052
+focus   :   mCurrentFocus=Window{8ed908f u0 com.ltf.livebetter/com.ltf.livebetter.MainActivity}
+crash   : clean
+shot    : H:\Project\MyProject\AndroidProject\LiveBetter\docs\verification\proof-launch-home.png
+ui      : H:\Project\MyProject\AndroidProject\LiveBetter\docs\verification\proof-launch-home.xml
+verdict : PASS
